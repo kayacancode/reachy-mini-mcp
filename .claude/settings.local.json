@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__reachy-mini__reachy_move_head"
+    ]
+  }
+}
